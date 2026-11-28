@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Care Hospital</title>
+    <link rel=""stylesheet"href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>City Care Hospital</h1>
+        <p>Your Health, Our Priority</p>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#doctors">Doctors</a></li>
+                <li><a href="#appointment">Appointment</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home">
+            <h2>Welcome to City Care Hospital</h2>
+            <p>
+                We provide quality healthcare services with experienced
+                doctors and modern medical facilities.
+            </p>
+        </section>
+
+        <section id="services">
+            <h2>Our Services</h2>
+            <ul>
+                <li>Cardiology</li>
+                <li>Neurology</li>
+                <li>Orthopedics</li>
+                <li>Pediatrics</li>
+                <li>General Medicine</li>
+            </ul>
+        </section>
+
+        <section id="doctors">
+            <h2>Our Doctors</h2>
+
+            <article>
+                <h3>Dr. Ravi Kumar</h3>
+                <p>Cardiologist</p>
+            </article>
+
+            <article>
+                <h3>Dr. Priya Sharma</h3>
+                <p>Pediatrician</p>
+            </article>
+
+            <article>
+                <h3>Dr. Suresh Reddy</h3>
+                <p>Orthopedic Specialist</p>
+            </article>
+        </section>
+
+        <section id="appointment">
+            <h2>Book an Appointment</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Patient Information</legend>
+
+                    <label for="patient-name">Full Name:</label>
+                    <input type="text" id="patient-name"
+                           name="patient-name" required
+                           autocomplete="name">
+                    <br><br>
+
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email"
+                           name="email" required
+                           autocomplete="email">
+                    <br><br>
+
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone"
+                           name="phone" required
+                           autocomplete="tel">
+                    <br><br>
+
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob"
+                           name="dob" required>
+                    <br><br>
+
+                    <label for="department">Select Department:</label>
+                    <select id="department" name="department" required>
+                        <option value="">Choose Department</option>
+                        <option value="cardiology">Cardiology</option>
+                        <option value="neurology">Neurology</option>
+                        <option value="orthopedics">Orthopedics</option>
+                        <option value="pediatrics">Pediatrics</option>
+                        <option value="general-medicine">General Medicine</option>
+                    </select>
+                    <br><br>
+
+                    <label for="appointment-date">Appointment Date:</label>
+                    <input type="date" id="appointment-date"
+                           name="appointment-date" required>
+                    <br><br>
+
+                    <label for="message">Additional Information:</label>
+                    <textarea id="message" name="message"
+                              rows="4" cols="40"></textarea>
+                    <br><br>
+
+                    <button type="submit">Book Appointment</button>
+
+                </fieldset>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer id="contact">
+        <h2>Contact Us</h2>
+        <p>Address: Vijayawada, Andhra Pradesh</p>
+        <p>Phone: 9876543210</p>
+        <p>Email: info@citycarehospital.com</p>
+        <p>&copy; 2026 City Care Hospital. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
